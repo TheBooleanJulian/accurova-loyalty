@@ -1,4 +1,4 @@
-fastapi
-uvicorn[standard]
-pydantic
-python-telegram-bot
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+python-telegram-bot==22.8
