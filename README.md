@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="Accurova Loyalty: One points ledger, three access points: Telegram bot, web portal, QR codes" width="100%"></p>
+
 <div align="center">
 
 # Accurova Loyalty
@@ -140,12 +142,14 @@ Idempotent — safe to call more than once with the same `invoice_id`; points ar
 - **v0.2.0** — Jul 2026 — Switched to dual licensing: AGPLv3 for community use, commercial license option added; removed earlier template agreement
 - **v0.1.0** — Jul 2026 — Initial release: FastAPI backend with SQLite ledger, Telegram bot with referral deep-links, single-file HTML web portal with OTP auth
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
 - **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
 ---
 
