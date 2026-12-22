@@ -32,7 +32,9 @@ Accurova Loyalty is a points ledger for service businesses (built alongside Invo
 
 ## Screenshots
 
-_Screenshots coming soon._
+Shown with a demo client.
+
+![Client portal with points balance, referral code and recent activity](docs/screenshots/portal.png)
 
 ## Tech Stack
 
